@@ -7,7 +7,7 @@ TWF is the working title of this app. It should be renamed.
 
 The future name of the app should reflect:
 - The app's focus and capabilities
-- It's ties to the Humanities
+- Its ties to the Humanities
 
 ### Proposition: CLERQ
 - Could stand for: Collect, Label, Enrich, Review, Query
