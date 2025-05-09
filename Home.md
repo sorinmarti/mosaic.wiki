@@ -20,4 +20,9 @@ The future name of the app should reflect:
 - ![image](https://github.com/user-attachments/assets/e55250ed-4b91-49b6-8918-f56a0db94878)
 
 
+### Proposition: SCRIBE
+- Could stand for: Structure, Curate, Review, Integrate, Build, Export
+- ![image](https://github.com/user-attachments/assets/b0b7b774-3d44-428a-9b24-4989a848ccb7)
+
+
 Please extend this page
