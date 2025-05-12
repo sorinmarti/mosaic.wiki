@@ -25,4 +25,9 @@ The future name of the app should reflect:
 - ![image](https://github.com/user-attachments/assets/b0b7b774-3d44-428a-9b24-4989a848ccb7)
 
 
+### Proposition: MOSAIC
+- Could stand for: Manage, Organize, Structure, Analyze, Integrate, Curate. 
+- ![image](https://github.com/user-attachments/assets/0a3e7061-7f1b-4ed1-870a-4f92a2dc140c)
+
+
 Please extend this page
